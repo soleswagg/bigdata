@@ -1,0 +1,13 @@
+.env
+**/.env
+**/*.session
+**/*.session-journal
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/checkpoints/*
+!**/checkpoints/.gitkeep
+**/output/*
+!**/output/.gitkeep
+**/data_hw2/*
+!**/data_hw2/.gitkeep
+/dz4/data/ml-latest/ratings.csv
